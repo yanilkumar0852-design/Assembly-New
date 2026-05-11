@@ -1,0 +1,17 @@
+﻿Report Name: C:\Users\prave\OneDrive\Desktop\assy1\ASSEMBLY 1\report.txt
+Report Time: 31-03-2025 16:02:48
+Report Options:
+    Part Names
+
+Select Set #1:
+    SHAFT.par:2
+
+Select Set #2:
+    SHAFT.par:1
+
+Interferences:
+    1 of 1
+    SHAFT.par:2
+    SHAFT.par:1
+
+    1 Interferences Detected
